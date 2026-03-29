@@ -1,0 +1,1247 @@
+[
+  {
+    "id": "law_001",
+    "name_en": "Transfer of Property Act 1882",
+    "name_hi": "संपत्ति हस्तांतरण अधिनियम 1882",
+    "category": "property_land",
+    "summary_en": "Governs the transfer of property between living persons. It covers sale, mortgage, lease, exchange, and gift of immovable property.",
+    "summary_hi": "जीवित व्यक्तियों के बीच संपत्ति के हस्तांतरण को नियंत्रित करता है। इसमें अचल संपत्ति की बिक्री, गिरवी, पट्टा, विनिमय और उपहार शामिल हैं।",
+    "key_sections": [
+      {
+        "section": "Section 5",
+        "title_en": "Transfer of Property defined",
+        "title_hi": "संपत्ति हस्तांतरण की परिभाषा",
+        "explanation_en": "Defines what constitutes a transfer of property — any act by which a person conveys property to another.",
+        "explanation_hi": "संपत्ति हस्तांतरण की परिभाषा — कोई भी कार्य जिसके द्वारा कोई व्यक्ति दूसरे को संपत्ति हस्तांतरित करता है।"
+      },
+      {
+        "section": "Section 54",
+        "title_en": "Sale of Immovable Property",
+        "title_hi": "अचल संपत्ति की बिक्री",
+        "explanation_en": "Sale is a transfer of ownership in exchange for a price paid or promised. Properties above ₹100 must be registered.",
+        "explanation_hi": "बिक्री स्वामित्व का हस्तांतरण है जिसके बदले कीमत दी या वादा की जाती है। ₹100 से अधिक की संपत्ति का पंजीकरण अनिवार्य है।"
+      },
+      {
+        "section": "Section 58",
+        "title_en": "Mortgage",
+        "title_hi": "गिरवी/बंधक",
+        "explanation_en": "Mortgage is the transfer of interest in property to secure a loan. The property acts as collateral.",
+        "explanation_hi": "गिरवी ऋण सुरक्षित करने के लिए संपत्ति में हित का हस्तांतरण है। संपत्ति जमानत के रूप में काम करती है।"
+      }
+    ],
+    "practical_tip_en": "Always get property documents registered at the sub-registrar office. Unregistered sale deeds for property above ₹100 are not valid.",
+    "practical_tip_hi": "हमेशा संपत्ति के दस्तावेज़ उप-पंजीयक कार्यालय में पंजीकृत करवाएं। ₹100 से अधिक की संपत्ति के अपंजीकृत बिक्री विलेख मान्य नहीं हैं।",
+    "tags": [
+      "property",
+      "sale",
+      "mortgage",
+      "lease",
+      "land",
+      "registration"
+    ]
+  },
+  {
+    "id": "law_002",
+    "name_en": "Land Acquisition Act 2013",
+    "name_hi": "भूमि अधिग्रहण अधिनियम 2013",
+    "category": "property_land",
+    "summary_en": "Regulates how the government can acquire private land for public purposes. Ensures fair compensation and rehabilitation for affected families.",
+    "summary_hi": "सरकार सार्वजनिक उद्देश्यों के लिए निजी भूमि कैसे अधिग्रहित कर सकती है, यह नियंत्रित करता है। प्रभावित परिवारों के लिए उचित मुआवज़ा और पुनर्वास सुनिश्चित करता है।",
+    "key_sections": [
+      {
+        "section": "Section 26",
+        "title_en": "Determining Market Value",
+        "title_hi": "बाज़ार मूल्य निर्धारण",
+        "explanation_en": "Compensation must be based on market value of the land. In rural areas, compensation is 2x the market value; in urban areas, it's 1x.",
+        "explanation_hi": "मुआवज़ा भूमि के बाज़ार मूल्य पर आधारित होना चाहिए। ग्रामीण क्षेत्रों में मुआवज़ा बाज़ार मूल्य का 2 गुना और शहरी क्षेत्रों में 1 गुना होता है।"
+      },
+      {
+        "section": "Section 3(za)",
+        "title_en": "Public Purpose defined",
+        "title_hi": "सार्वजनिक उद्देश्य की परिभाषा",
+        "explanation_en": "Defines what counts as public purpose — infrastructure, defense, housing for poor, planned development, etc.",
+        "explanation_hi": "सार्वजनिक उद्देश्य की परिभाषा — बुनियादी ढांचा, रक्षा, गरीबों के लिए आवास, नियोजित विकास आदि।"
+      }
+    ],
+    "practical_tip_en": "If your land is being acquired, you have the right to fair compensation (at least market value) and rehabilitation benefits under this Act.",
+    "practical_tip_hi": "यदि आपकी भूमि अधिग्रहित की जा रही है, तो इस अधिनियम के तहत आपको उचित मुआवज़ा और पुनर्वास लाभ का अधिकार है।",
+    "tags": [
+      "land",
+      "acquisition",
+      "compensation",
+      "government",
+      "rehabilitation"
+    ]
+  },
+  {
+    "id": "law_003",
+    "name_en": "Hindu Marriage Act 1955",
+    "name_hi": "हिन्दू विवाह अधिनियम 1955",
+    "category": "family_marriage",
+    "summary_en": "Governs marriage and divorce among Hindus, Buddhists, Jains, and Sikhs. Sets rules for valid marriage, divorce grounds, and maintenance.",
+    "summary_hi": "हिन्दुओं, बौद्धों, जैनों और सिखों के बीच विवाह और तलाक को नियंत्रित करता है। वैध विवाह, तलाक के आधार और भरण-पोषण के नियम निर्धारित करता है।",
+    "key_sections": [
+      {
+        "section": "Section 5",
+        "title_en": "Conditions for Hindu Marriage",
+        "title_hi": "हिन्दू विवाह की शर्तें",
+        "explanation_en": "Bridegroom must be 21+, bride 18+. Neither should have a living spouse. Both must be mentally fit and not within prohibited relationship.",
+        "explanation_hi": "वर की आयु 21+ और वधू की 18+ होनी चाहिए। किसी का भी जीवित जीवनसाथी नहीं होना चाहिए।"
+      },
+      {
+        "section": "Section 13",
+        "title_en": "Grounds for Divorce",
+        "title_hi": "तलाक के आधार",
+        "explanation_en": "Divorce can be sought on grounds of adultery, cruelty, desertion (2 years), mental disorder, or mutual consent.",
+        "explanation_hi": "व्यभिचार, क्रूरता, परित्याग (2 वर्ष), मानसिक विकार, या आपसी सहमति के आधार पर तलाक मांगा जा सकता है।"
+      },
+      {
+        "section": "Section 13B",
+        "title_en": "Mutual Consent Divorce",
+        "title_hi": "आपसी सहमति से तलाक",
+        "explanation_en": "Both spouses agree to divorce. After filing, there is a 6-month cooling period before the court grants divorce.",
+        "explanation_hi": "दोनों पति-पत्नी तलाक के लिए सहमत हों। दाखिल करने के बाद 6 महीने की कूलिंग अवधि होती है।"
+      }
+    ],
+    "practical_tip_en": "Mutual consent divorce is the fastest way — takes about 6-18 months. Contested divorce can take years.",
+    "practical_tip_hi": "आपसी सहमति से तलाक सबसे तेज़ तरीका है — लगभग 6-18 महीने लगते हैं। विवादित तलाक में वर्षों लग सकते हैं।",
+    "tags": [
+      "marriage",
+      "divorce",
+      "hindu",
+      "family",
+      "maintenance",
+      "custody"
+    ]
+  },
+  {
+    "id": "law_004",
+    "name_en": "Muslim Personal Law (Shariat) Application Act 1937",
+    "name_hi": "मुस्लिम पर्सनल लॉ (शरीयत) अनुप्रयोग अधिनियम 1937",
+    "category": "family_marriage",
+    "summary_en": "Applies Islamic personal law to Muslims in India for marriage, divorce, inheritance, and maintenance matters.",
+    "summary_hi": "भारत में मुसलमानों पर विवाह, तलाक, विरासत और भरण-पोषण के मामलों में इस्लामी व्यक्तिगत कानून लागू करता है।",
+    "key_sections": [
+      {
+        "section": "Section 2",
+        "title_en": "Application of Personal Law",
+        "title_hi": "व्यक्तिगत कानून का अनुप्रयोग",
+        "explanation_en": "Islamic law applies to Muslims in matters of marriage, divorce, maintenance, gifts, trusts, and inheritance.",
+        "explanation_hi": "विवाह, तलाक, भरण-पोषण, उपहार, ट्रस्ट और विरासत के मामलों में मुसलमानों पर इस्लामी कानून लागू होता है।"
+      }
+    ],
+    "practical_tip_en": "Muslim women have the right to maintenance under both personal law and Section 125 CrPC. The Supreme Court has upheld this right.",
+    "practical_tip_hi": "मुस्लिम महिलाओं को व्यक्तिगत कानून और धारा 125 CrPC दोनों के तहत भरण-पोषण का अधिकार है।",
+    "tags": [
+      "muslim",
+      "marriage",
+      "divorce",
+      "inheritance",
+      "shariat"
+    ]
+  },
+  {
+    "id": "law_005",
+    "name_en": "Special Marriage Act 1954",
+    "name_hi": "विशेष विवाह अधिनियम 1954",
+    "category": "family_marriage",
+    "summary_en": "Allows marriage between people of different religions or castes. Provides a civil form of marriage independent of religious customs.",
+    "summary_hi": "विभिन्न धर्मों या जातियों के लोगों के बीच विवाह की अनुमति देता है। धार्मिक रीति-रिवाजों से स्वतंत्र विवाह का नागरिक रूप प्रदान करता है।",
+    "key_sections": [
+      {
+        "section": "Section 4",
+        "title_en": "Conditions for Marriage",
+        "title_hi": "विवाह की शर्तें",
+        "explanation_en": "Male must be 21+, female 18+. Neither should have a living spouse. Both must give free consent.",
+        "explanation_hi": "पुरुष 21+ और महिला 18+ होनी चाहिए। किसी का जीवित जीवनसाथी नहीं होना चाहिए। दोनों की स्वतंत्र सहमति ज़रूरी है।"
+      }
+    ],
+    "practical_tip_en": "If you're marrying someone from a different religion, you can register under the Special Marriage Act. You need to give 30 days' notice to the Marriage Officer.",
+    "practical_tip_hi": "यदि आप किसी अन्य धर्म के व्यक्ति से विवाह कर रहे हैं, तो विशेष विवाह अधिनियम के तहत पंजीकरण कर सकते हैं। 30 दिन पहले नोटिस देना होगा।",
+    "tags": [
+      "marriage",
+      "inter-religion",
+      "civil",
+      "registration"
+    ]
+  },
+  {
+    "id": "law_006",
+    "name_en": "Minimum Wages Act 1948",
+    "name_hi": "न्यूनतम मजदूरी अधिनियम 1948",
+    "category": "labour_employment",
+    "summary_en": "Ensures workers receive a minimum wage fixed by the government. Employers cannot pay below this rate.",
+    "summary_hi": "सुनिश्चित करता है कि श्रमिकों को सरकार द्वारा निर्धारित न्यूनतम मजदूरी मिले। नियोक्ता इससे कम भुगतान नहीं कर सकते।",
+    "key_sections": [
+      {
+        "section": "Section 3",
+        "title_en": "Fixing of Minimum Wages",
+        "title_hi": "न्यूनतम मजदूरी का निर्धारण",
+        "explanation_en": "Government fixes minimum wages for different types of employment. Wages are revised periodically.",
+        "explanation_hi": "सरकार विभिन्न प्रकार के रोज़गार के लिए न्यूनतम मजदूरी निर्धारित करती है। मजदूरी समय-समय पर संशोधित की जाती है।"
+      },
+      {
+        "section": "Section 22",
+        "title_en": "Penalty for paying below minimum wages",
+        "title_hi": "न्यूनतम मजदूरी से कम भुगतान पर दंड",
+        "explanation_en": "An employer paying less than minimum wage can be imprisoned up to 6 months or fined up to ₹500 or both.",
+        "explanation_hi": "न्यूनतम मजदूरी से कम भुगतान करने वाले नियोक्ता को 6 महीने तक की कैद या ₹500 तक का जुर्माना या दोनों हो सकते हैं।"
+      }
+    ],
+    "practical_tip_en": "Check your state's minimum wage rate on the labour department website. If paid less, complain to the Labour Commissioner.",
+    "practical_tip_hi": "अपने राज्य की न्यूनतम मजदूरी दर श्रम विभाग की वेबसाइट पर जांचें। कम भुगतान होने पर श्रम आयुक्त से शिकायत करें।",
+    "tags": [
+      "wages",
+      "labour",
+      "minimum",
+      "employment",
+      "worker"
+    ]
+  },
+  {
+    "id": "law_007",
+    "name_en": "Factories Act 1948",
+    "name_hi": "कारखाना अधिनियम 1948",
+    "category": "labour_employment",
+    "summary_en": "Regulates working conditions in factories — safety, health, working hours, and welfare of factory workers.",
+    "summary_hi": "कारखानों में कार्य स्थितियों को नियंत्रित करता है — सुरक्षा, स्वास्थ्य, कार्य के घंटे और कारखाना श्रमिकों का कल्याण।",
+    "key_sections": [
+      {
+        "section": "Section 51",
+        "title_en": "Weekly Working Hours",
+        "title_hi": "साप्ताहिक कार्य घंटे",
+        "explanation_en": "No adult worker shall work more than 48 hours in a week.",
+        "explanation_hi": "कोई भी वयस्क श्रमिक सप्ताह में 48 घंटे से अधिक काम नहीं करेगा।"
+      },
+      {
+        "section": "Section 59",
+        "title_en": "Overtime Wages",
+        "title_hi": "ओवरटाइम मजदूरी",
+        "explanation_en": "Workers must be paid double the ordinary rate for overtime work.",
+        "explanation_hi": "ओवरटाइम काम के लिए श्रमिकों को सामान्य दर का दोगुना भुगतान किया जाना चाहिए।"
+      }
+    ],
+    "practical_tip_en": "Factory workers are entitled to double wages for overtime. If not paid, file a complaint with the Factory Inspector.",
+    "practical_tip_hi": "कारखाना श्रमिक ओवरटाइम के लिए दोगुनी मजदूरी के हकदार हैं। भुगतान न होने पर कारखाना निरीक्षक से शिकायत करें।",
+    "tags": [
+      "factory",
+      "workers",
+      "safety",
+      "overtime",
+      "hours"
+    ]
+  },
+  {
+    "id": "law_008",
+    "name_en": "POSH Act 2013 (Sexual Harassment at Workplace)",
+    "name_hi": "कार्यस्थल पर यौन उत्पीड़न रोकथाम अधिनियम 2013",
+    "category": "labour_employment",
+    "summary_en": "Protects women from sexual harassment at the workplace. Every employer with 10+ employees must set up an Internal Complaints Committee.",
+    "summary_hi": "कार्यस्थल पर महिलाओं को यौन उत्पीड़न से सुरक्षा प्रदान करता है। 10+ कर्मचारियों वाले नियोक्ता को आंतरिक शिकायत समिति बनानी होगी।",
+    "key_sections": [
+      {
+        "section": "Section 2",
+        "title_en": "Definition of Sexual Harassment",
+        "title_hi": "यौन उत्पीड़न की परिभाषा",
+        "explanation_en": "Includes physical contact, demand for sexual favours, sexually coloured remarks, showing pornography, and any unwelcome sexual conduct.",
+        "explanation_hi": "शारीरिक संपर्क, यौन अनुग्रह की मांग, यौन टिप्पणियां, अश्लील सामग्री दिखाना, और कोई भी अवांछित यौन आचरण शामिल है।"
+      },
+      {
+        "section": "Section 4",
+        "title_en": "Internal Complaints Committee",
+        "title_hi": "आंतरिक शिकायत समिति",
+        "explanation_en": "Every workplace with 10+ employees must create an ICC headed by a senior woman employee.",
+        "explanation_hi": "10+ कर्मचारियों वाले हर कार्यस्थल को एक वरिष्ठ महिला कर्मचारी की अध्यक्षता में ICC बनाना होगा।"
+      }
+    ],
+    "practical_tip_en": "If you face harassment at work, file a written complaint with the Internal Complaints Committee within 3 months of the incident.",
+    "practical_tip_hi": "कार्यस्थल पर उत्पीड़न होने पर घटना के 3 महीने के भीतर आंतरिक शिकायत समिति में लिखित शिकायत दर्ज करें।",
+    "tags": [
+      "sexual harassment",
+      "workplace",
+      "women",
+      "POSH",
+      "complaint"
+    ]
+  },
+  {
+    "id": "law_009",
+    "name_en": "Indian Penal Code (IPC) / Bharatiya Nyaya Sanhita (BNS)",
+    "name_hi": "भारतीय दंड संहिता / भारतीय न्याय संहिता",
+    "category": "criminal",
+    "summary_en": "The main criminal law of India defining offences and punishments. BNS 2023 replaced IPC from July 2024 with modernized provisions.",
+    "summary_hi": "भारत का मुख्य आपराधिक कानून जो अपराधों और दंडों को परिभाषित करता है। BNS 2023 ने जुलाई 2024 से IPC को आधुनिक प्रावधानों के साथ बदला।",
+    "key_sections": [
+      {
+        "section": "Section 302 IPC / Section 101 BNS",
+        "title_en": "Murder",
+        "title_hi": "हत्या",
+        "explanation_en": "Punishment for murder — life imprisonment or death sentence.",
+        "explanation_hi": "हत्या का दंड — आजीवन कारावास या मृत्युदंड।"
+      },
+      {
+        "section": "Section 420 IPC / Section 316 BNS",
+        "title_en": "Cheating & Fraud",
+        "title_hi": "धोखाधड़ी",
+        "explanation_en": "Cheating and dishonestly inducing delivery of property. Punishment up to 7 years imprisonment and fine.",
+        "explanation_hi": "धोखा देकर संपत्ति प्राप्त करना। 7 वर्ष तक कारावास और जुर्माना।"
+      },
+      {
+        "section": "Section 498A IPC / Section 84 BNS",
+        "title_en": "Cruelty by Husband/Relatives",
+        "title_hi": "पति/रिश्तेदारों द्वारा क्रूरता",
+        "explanation_en": "Husband or his relatives subjecting a woman to cruelty. Punishment up to 3 years and fine.",
+        "explanation_hi": "पति या उसके रिश्तेदारों द्वारा महिला के साथ क्रूरता। 3 वर्ष तक कारावास और जुर्माना।"
+      }
+    ],
+    "practical_tip_en": "If you're a victim of any crime, file an FIR at the nearest police station. Police cannot refuse to register an FIR (Section 154 CrPC).",
+    "practical_tip_hi": "किसी अपराध का शिकार होने पर नज़दीकी थाने में FIR दर्ज करें। पुलिस FIR दर्ज करने से मना नहीं कर सकती (धारा 154 CrPC)।",
+    "tags": [
+      "criminal",
+      "IPC",
+      "BNS",
+      "murder",
+      "cheating",
+      "theft",
+      "assault"
+    ]
+  },
+  {
+    "id": "law_010",
+    "name_en": "Code of Criminal Procedure (CrPC) / BNSS 2023",
+    "name_hi": "दंड प्रक्रिया संहिता / भारतीय नागरिक सुरक्षा संहिता 2023",
+    "category": "criminal",
+    "summary_en": "Defines procedures for investigation, trial, and sentencing in criminal cases. BNSS 2023 replaced CrPC from July 2024.",
+    "summary_hi": "आपराधिक मामलों में जांच, मुकदमा और सज़ा की प्रक्रिया को परिभाषित करता है। BNSS 2023 ने जुलाई 2024 से CrPC को बदला।",
+    "key_sections": [
+      {
+        "section": "Section 41 CrPC",
+        "title_en": "When Police Can Arrest Without Warrant",
+        "title_hi": "पुलिस बिना वारंट कब गिरफ्तार कर सकती है",
+        "explanation_en": "Police can arrest without warrant for cognizable offences. They must record reasons for arrest.",
+        "explanation_hi": "संज्ञेय अपराधों में पुलिस बिना वारंट गिरफ्तार कर सकती है। गिरफ्तारी के कारण दर्ज करने होंगे।"
+      },
+      {
+        "section": "Section 437/439 CrPC",
+        "title_en": "Bail",
+        "title_hi": "जमानत",
+        "explanation_en": "Bail is a right in bailable offences. In non-bailable offences, it is at the court's discretion.",
+        "explanation_hi": "जमानती अपराधों में जमानत अधिकार है। गैर-जमानती अपराधों में यह न्यायालय के विवेक पर है।"
+      },
+      {
+        "section": "Section 154 CrPC",
+        "title_en": "FIR Registration",
+        "title_hi": "FIR दर्ज करना",
+        "explanation_en": "Police must register FIR for cognizable offences. If they refuse, you can approach the SP or Magistrate.",
+        "explanation_hi": "संज्ञेय अपराधों के लिए पुलिस को FIR दर्ज करनी होगी। मना करने पर SP या मजिस्ट्रेट से संपर्क करें।"
+      }
+    ],
+    "practical_tip_en": "You have the right to get a free copy of your FIR. If police refuse to file FIR, send a written complaint to the Superintendent of Police.",
+    "practical_tip_hi": "आपको FIR की मुफ्त कॉपी पाने का अधिकार है। पुलिस FIR दर्ज न करे तो पुलिस अधीक्षक को लिखित शिकायत भेजें।",
+    "tags": [
+      "criminal",
+      "FIR",
+      "bail",
+      "arrest",
+      "trial",
+      "procedure"
+    ]
+  },
+  {
+    "id": "law_011",
+    "name_en": "Consumer Protection Act 2019",
+    "name_hi": "उपभोक्ता संरक्षण अधिनियम 2019",
+    "category": "consumer_rights",
+    "summary_en": "Protects buyers of goods and services from unfair trade practices. Allows online complaints and covers e-commerce purchases.",
+    "summary_hi": "वस्तुओं और सेवाओं के खरीदारों को अनुचित व्यापार प्रथाओं से सुरक्षा देता है। ऑनलाइन शिकायत और ई-कॉमर्स खरीद को कवर करता है।",
+    "key_sections": [
+      {
+        "section": "Section 2(7)",
+        "title_en": "Who is a Consumer?",
+        "title_hi": "उपभोक्ता कौन है?",
+        "explanation_en": "Any person who buys goods or hires services for personal use (not for resale). Includes online buyers.",
+        "explanation_hi": "कोई भी व्यक्ति जो व्यक्तिगत उपयोग के लिए सामान खरीदता या सेवा लेता है (पुनर्विक्रय के लिए नहीं)। ऑनलाइन खरीदार भी शामिल।"
+      },
+      {
+        "section": "Section 35",
+        "title_en": "Filing Consumer Complaint",
+        "title_hi": "उपभोक्ता शिकायत दर्ज करना",
+        "explanation_en": "Complaints can be filed online at edaakhil.nic.in. District Commission handles claims up to ₹1 crore.",
+        "explanation_hi": "शिकायत edaakhil.nic.in पर ऑनलाइन दर्ज की जा सकती है। ₹1 करोड़ तक के दावे जिला आयोग में।"
+      }
+    ],
+    "practical_tip_en": "You can file a consumer complaint online at edaakhil.nic.in. No lawyer needed — you can argue your own case.",
+    "practical_tip_hi": "आप edaakhil.nic.in पर ऑनलाइन उपभोक्ता शिकायत दर्ज कर सकते हैं। वकील की ज़रूरत नहीं — आप खुद अपना केस लड़ सकते हैं।",
+    "tags": [
+      "consumer",
+      "complaint",
+      "refund",
+      "shopping",
+      "e-commerce",
+      "unfair trade"
+    ]
+  },
+  {
+    "id": "law_012",
+    "name_en": "Right to Information Act 2005 (RTI)",
+    "name_hi": "सूचना का अधिकार अधिनियम 2005",
+    "category": "consumer_rights",
+    "summary_en": "Gives every citizen the right to request information from government bodies. Government must respond within 30 days.",
+    "summary_hi": "हर नागरिक को सरकारी निकायों से सूचना मांगने का अधिकार देता है। सरकार को 30 दिन के भीतर जवाब देना होगा।",
+    "key_sections": [
+      {
+        "section": "Section 6",
+        "title_en": "How to File RTI",
+        "title_hi": "RTI कैसे दायर करें",
+        "explanation_en": "Write a simple application to the Public Information Officer with ₹10 fee. Can also be filed online at rtionline.gov.in.",
+        "explanation_hi": "जन सूचना अधिकारी को ₹10 शुल्क के साथ सरल आवेदन लिखें। rtionline.gov.in पर ऑनलाइन भी दायर कर सकते हैं।"
+      },
+      {
+        "section": "Section 7",
+        "title_en": "Time Limit for Response",
+        "title_hi": "जवाब की समय सीमा",
+        "explanation_en": "PIO must provide information within 30 days. For matters involving life or liberty, within 48 hours.",
+        "explanation_hi": "PIO को 30 दिन के भीतर सूचना देनी होगी। जीवन या स्वतंत्रता से जुड़े मामलों में 48 घंटे के भीतर।"
+      }
+    ],
+    "practical_tip_en": "File RTI online at rtionline.gov.in for just ₹10. BPL card holders are exempt from the fee.",
+    "practical_tip_hi": "rtionline.gov.in पर केवल ₹10 में ऑनलाइन RTI दायर करें। BPL कार्ड धारकों को शुल्क से छूट है।",
+    "tags": [
+      "RTI",
+      "information",
+      "government",
+      "transparency",
+      "citizen rights"
+    ]
+  },
+  {
+    "id": "law_013",
+    "name_en": "Information Technology Act 2000",
+    "name_hi": "सूचना प्रौद्योगिकी अधिनियम 2000",
+    "category": "digital_cyber",
+    "summary_en": "Governs electronic transactions and cybercrime in India. Covers hacking, data theft, identity fraud, and online defamation.",
+    "summary_hi": "भारत में इलेक्ट्रॉनिक लेनदेन और साइबर अपराध को नियंत्रित करता है। हैकिंग, डेटा चोरी, पहचान धोखाधड़ी और ऑनलाइन मानहानि को कवर करता है।",
+    "key_sections": [
+      {
+        "section": "Section 43",
+        "title_en": "Unauthorized Access to Computer",
+        "title_hi": "कंप्यूटर तक अनाधिकृत पहुंच",
+        "explanation_en": "Accessing someone's computer without permission and causing damage — liable to pay compensation up to ₹5 crore.",
+        "explanation_hi": "बिना अनुमति किसी के कंप्यूटर तक पहुंच और नुकसान — ₹5 करोड़ तक मुआवज़ा देना होगा।"
+      },
+      {
+        "section": "Section 66C",
+        "title_en": "Identity Theft",
+        "title_hi": "पहचान चोरी",
+        "explanation_en": "Using someone else's digital identity fraudulently. Punishment up to 3 years imprisonment and ₹1 lakh fine.",
+        "explanation_hi": "किसी की डिजिटल पहचान का धोखाधड़ी से उपयोग। 3 वर्ष तक कारावास और ₹1 लाख जुर्माना।"
+      },
+      {
+        "section": "Section 67",
+        "title_en": "Publishing Obscene Content Online",
+        "title_hi": "ऑनलाइन अश्लील सामग्री प्रकाशित करना",
+        "explanation_en": "Publishing or sharing obscene material electronically. First offence: up to 3 years and ₹5 lakh fine.",
+        "explanation_hi": "इलेक्ट्रॉनिक रूप से अश्लील सामग्री प्रकाशित करना। पहला अपराध: 3 वर्ष तक और ₹5 लाख जुर्माना।"
+      }
+    ],
+    "practical_tip_en": "Report cybercrime at cybercrime.gov.in or call 1930. Save screenshots as evidence before reporting.",
+    "practical_tip_hi": "cybercrime.gov.in पर या 1930 पर कॉल करके साइबर अपराध की रिपोर्ट करें। रिपोर्ट करने से पहले स्क्रीनशॉट सबूत के रूप में सहेजें।",
+    "tags": [
+      "cyber",
+      "hacking",
+      "identity theft",
+      "online fraud",
+      "IT Act",
+      "digital"
+    ]
+  },
+  {
+    "id": "law_014",
+    "name_en": "Digital Personal Data Protection Act 2023",
+    "name_hi": "डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम 2023",
+    "category": "digital_cyber",
+    "summary_en": "Protects personal data of individuals in the digital space. Companies must get consent before collecting data and allow users to delete it.",
+    "summary_hi": "डिजिटल स्पेस में व्यक्तियों के व्यक्तिगत डेटा की सुरक्षा करता है। कंपनियों को डेटा एकत्र करने से पहले सहमति लेनी होगी।",
+    "key_sections": [
+      {
+        "section": "Section 6",
+        "title_en": "Consent Required",
+        "title_hi": "सहमति आवश्यक",
+        "explanation_en": "Companies must get clear, informed consent before collecting personal data. You can withdraw consent anytime.",
+        "explanation_hi": "कंपनियों को व्यक्तिगत डेटा एकत्र करने से पहले स्पष्ट, सूचित सहमति लेनी होगी। आप कभी भी सहमति वापस ले सकते हैं।"
+      },
+      {
+        "section": "Section 12",
+        "title_en": "Right to Erasure",
+        "title_hi": "मिटाने का अधिकार",
+        "explanation_en": "You can request any company to delete your personal data. They must comply within a reasonable time.",
+        "explanation_hi": "आप किसी भी कंपनी से अपना व्यक्तिगत डेटा हटाने का अनुरोध कर सकते हैं।"
+      }
+    ],
+    "practical_tip_en": "You can ask any app or website to delete your personal data. They are legally bound to comply under this Act.",
+    "practical_tip_hi": "आप किसी भी ऐप या वेबसाइट से अपना व्यक्तिगत डेटा हटाने को कह सकते हैं। वे इस अधिनियम के तहत कानूनी रूप से बाध्य हैं।",
+    "tags": [
+      "data privacy",
+      "personal data",
+      "consent",
+      "digital",
+      "DPDP"
+    ]
+  },
+  {
+    "id": "law_015",
+    "name_en": "Mental Healthcare Act 2017",
+    "name_hi": "मानसिक स्वास्थ्य देखभाल अधिनियम 2017",
+    "category": "health_medical",
+    "summary_en": "Guarantees right to mental healthcare and treatment. Decriminalizes suicide attempts and protects rights of persons with mental illness.",
+    "summary_hi": "मानसिक स्वास्थ्य देखभाल और उपचार का अधिकार सुनिश्चित करता है। आत्महत्या के प्रयास को अपराध से मुक्त करता है।",
+    "key_sections": [
+      {
+        "section": "Section 18",
+        "title_en": "Right to Mental Healthcare",
+        "title_hi": "मानसिक स्वास्थ्य देखभाल का अधिकार",
+        "explanation_en": "Every person has the right to access mental healthcare and treatment from government-run services.",
+        "explanation_hi": "हर व्यक्ति को सरकारी सेवाओं से मानसिक स्वास्थ्य देखभाल और उपचार प्राप्त करने का अधिकार है।"
+      },
+      {
+        "section": "Section 115",
+        "title_en": "Suicide Attempt Not an Offence",
+        "title_hi": "आत्महत्या का प्रयास अपराध नहीं",
+        "explanation_en": "A person who attempts suicide is presumed to be under severe stress and shall not be punished.",
+        "explanation_hi": "आत्महत्या का प्रयास करने वाला व्यक्ति गंभीर तनाव में माना जाएगा और दंडित नहीं किया जाएगा।"
+      }
+    ],
+    "practical_tip_en": "If someone attempts suicide, they need medical help — not police. This Act protects them from prosecution.",
+    "practical_tip_hi": "यदि कोई आत्महत्या का प्रयास करे, तो उन्हें चिकित्सा सहायता चाहिए — पुलिस नहीं। यह अधिनियम उन्हें मुकदमे से बचाता है।",
+    "tags": [
+      "mental health",
+      "suicide",
+      "treatment",
+      "healthcare",
+      "rights"
+    ]
+  },
+  {
+    "id": "law_016",
+    "name_en": "Medical Termination of Pregnancy (MTP) Act 1971",
+    "name_hi": "गर्भ का चिकित्सीय समापन अधिनियम 1971",
+    "category": "health_medical",
+    "summary_en": "Allows legal abortion up to 24 weeks in certain conditions. Protects the right of women to safe and legal abortion.",
+    "summary_hi": "कुछ शर्तों में 24 सप्ताह तक कानूनी गर्भपात की अनुमति देता है। महिलाओं के सुरक्षित और कानूनी गर्भपात के अधिकार की रक्षा करता है।",
+    "key_sections": [
+      {
+        "section": "Section 3",
+        "title_en": "When Pregnancy Can Be Terminated",
+        "title_hi": "गर्भ कब समाप्त किया जा सकता है",
+        "explanation_en": "Up to 20 weeks with one doctor's opinion, 20-24 weeks with two doctors' opinion (for special categories including rape survivors).",
+        "explanation_hi": "20 सप्ताह तक एक डॉक्टर की राय से, 20-24 सप्ताह तक दो डॉक्टरों की राय से (बलात्कार पीड़ितों सहित विशेष श्रेणियों के लिए)।"
+      }
+    ],
+    "practical_tip_en": "Unmarried women can also access legal abortion. The 2021 amendment extended the limit to 24 weeks for special categories.",
+    "practical_tip_hi": "अविवाहित महिलाएं भी कानूनी गर्भपात करा सकती हैं। 2021 संशोधन ने विशेष श्रेणियों के लिए सीमा 24 सप्ताह कर दी।",
+    "tags": [
+      "abortion",
+      "pregnancy",
+      "women",
+      "medical",
+      "MTP"
+    ]
+  },
+  {
+    "id": "law_017",
+    "name_en": "Right to Education Act 2009 (RTE)",
+    "name_hi": "शिक्षा का अधिकार अधिनियम 2009",
+    "category": "education",
+    "summary_en": "Makes free and compulsory education a right for every child aged 6–14. Private schools must reserve 25% seats for economically weaker sections.",
+    "summary_hi": "6-14 वर्ष के हर बच्चे के लिए मुफ्त और अनिवार्य शिक्षा को अधिकार बनाता है। निजी स्कूलों को आर्थिक रूप से कमज़ोर वर्गों के लिए 25% सीटें आरक्षित करनी होंगी।",
+    "key_sections": [
+      {
+        "section": "Section 3",
+        "title_en": "Right to Free Education",
+        "title_hi": "मुफ्त शिक्षा का अधिकार",
+        "explanation_en": "Every child aged 6-14 has the right to free education in a neighbourhood school.",
+        "explanation_hi": "6-14 वर्ष के हर बच्चे को पड़ोस के स्कूल में मुफ्त शिक्षा का अधिकार है।"
+      },
+      {
+        "section": "Section 12(1)(c)",
+        "title_en": "25% Reservation in Private Schools",
+        "title_hi": "निजी स्कूलों में 25% आरक्षण",
+        "explanation_en": "Private unaided schools must admit at least 25% children from weaker sections and disadvantaged groups at entry level.",
+        "explanation_hi": "निजी गैर-सहायता प्राप्त स्कूलों को प्रवेश स्तर पर कमज़ोर वर्गों से कम से कम 25% बच्चों को प्रवेश देना होगा।"
+      }
+    ],
+    "practical_tip_en": "If your child is denied admission in a private school under the 25% EWS quota, complain to the District Education Officer.",
+    "practical_tip_hi": "यदि आपके बच्चे को 25% EWS कोटे में निजी स्कूल में प्रवेश से मना किया जाए, तो जिला शिक्षा अधिकारी से शिकायत करें।",
+    "tags": [
+      "education",
+      "children",
+      "school",
+      "RTE",
+      "free education",
+      "admission"
+    ]
+  },
+  {
+    "id": "law_018",
+    "name_en": "UGC Anti-Ragging Regulations 2009",
+    "name_hi": "UGC रैगिंग विरोधी विनियम 2009",
+    "category": "education",
+    "summary_en": "Prohibits ragging in educational institutions. Institutions must have anti-ragging committees and helpline numbers.",
+    "summary_hi": "शैक्षणिक संस्थानों में रैगिंग पर प्रतिबंध लगाता है। संस्थानों में रैगिंग विरोधी समिति और हेल्पलाइन होनी चाहिए।",
+    "key_sections": [
+      {
+        "section": "Regulation 3",
+        "title_en": "Definition of Ragging",
+        "title_hi": "रैगिंग की परिभाषा",
+        "explanation_en": "Any act that causes physical or psychological harm, raises apprehension or shame in a student.",
+        "explanation_hi": "कोई भी कार्य जो किसी छात्र को शारीरिक या मानसिक हानि पहुंचाए, भय या शर्म का कारण बने।"
+      },
+      {
+        "section": "Regulation 7",
+        "title_en": "Punishment",
+        "title_hi": "सज़ा",
+        "explanation_en": "Ranges from suspension to expulsion, FIR under IPC, and institution can lose accreditation.",
+        "explanation_hi": "निलंबन से निष्कासन तक, IPC के तहत FIR, और संस्थान की मान्यता रद्द हो सकती है।"
+      }
+    ],
+    "practical_tip_en": "Report ragging to the national anti-ragging helpline: 1800-180-5522 or at antiragging.in.",
+    "practical_tip_hi": "रैगिंग की शिकायत राष्ट्रीय रैगिंग विरोधी हेल्पलाइन: 1800-180-5522 या antiragging.in पर करें।",
+    "tags": [
+      "ragging",
+      "college",
+      "students",
+      "education",
+      "harassment"
+    ]
+  },
+  {
+    "id": "law_019",
+    "name_en": "Environment Protection Act 1986",
+    "name_hi": "पर्यावरण संरक्षण अधिनियम 1986",
+    "category": "environment",
+    "summary_en": "Empowers the government to protect and improve the environment. Covers pollution control, hazardous waste, and environmental clearances.",
+    "summary_hi": "सरकार को पर्यावरण की सुरक्षा और सुधार का अधिकार देता है। प्रदूषण नियंत्रण, खतरनाक अपशिष्ट और पर्यावरणीय मंज़ूरी को कवर करता है।",
+    "key_sections": [
+      {
+        "section": "Section 3",
+        "title_en": "Powers of Central Government",
+        "title_hi": "केंद्र सरकार की शक्तियां",
+        "explanation_en": "Government can take all measures for environmental protection — set standards, restrict industrial areas, etc.",
+        "explanation_hi": "सरकार पर्यावरण संरक्षण के लिए सभी उपाय कर सकती है — मानक निर्धारित करना, औद्योगिक क्षेत्रों पर प्रतिबंध आदि।"
+      },
+      {
+        "section": "Section 15",
+        "title_en": "Penalty for Violations",
+        "title_hi": "उल्लंघन पर दंड",
+        "explanation_en": "Up to 5 years imprisonment and ₹1 lakh fine. Additional fine of ₹5000 per day for continuing violation.",
+        "explanation_hi": "5 वर्ष तक कारावास और ₹1 लाख जुर्माना। जारी उल्लंघन के लिए प्रतिदिन ₹5000 अतिरिक्त जुर्माना।"
+      }
+    ],
+    "practical_tip_en": "Report pollution or environmental violations to the State Pollution Control Board or file a complaint at NGT (National Green Tribunal).",
+    "practical_tip_hi": "प्रदूषण या पर्यावरणीय उल्लंघन की शिकायत राज्य प्रदूषण नियंत्रण बोर्ड या NGT में करें।",
+    "tags": [
+      "environment",
+      "pollution",
+      "waste",
+      "green tribunal",
+      "protection"
+    ]
+  },
+  {
+    "id": "law_020",
+    "name_en": "Forest Rights Act 2006",
+    "name_hi": "वन अधिकार अधिनियम 2006",
+    "category": "environment",
+    "summary_en": "Recognizes the rights of forest-dwelling tribal communities over forest land. Gives them right to live, cultivate, and use forest resources.",
+    "summary_hi": "वन में रहने वाले आदिवासी समुदायों के वन भूमि पर अधिकारों को मान्यता देता है। उन्हें रहने, खेती और वन संसाधनों के उपयोग का अधिकार देता है।",
+    "key_sections": [
+      {
+        "section": "Section 3",
+        "title_en": "Forest Rights of Tribals",
+        "title_hi": "आदिवासियों के वन अधिकार",
+        "explanation_en": "Tribal communities can claim right to live in forest, cultivate land, and collect minor forest produce.",
+        "explanation_hi": "आदिवासी समुदाय वन में रहने, भूमि पर खेती और लघु वन उपज एकत्र करने का अधिकार मांग सकते हैं।"
+      }
+    ],
+    "practical_tip_en": "Forest-dwelling tribals can claim up to 4 hectares of forest land for cultivation through the Gram Sabha.",
+    "practical_tip_hi": "वन में रहने वाले आदिवासी ग्राम सभा के माध्यम से खेती के लिए 4 हेक्टेयर तक वन भूमि का दावा कर सकते हैं।",
+    "tags": [
+      "forest",
+      "tribal",
+      "land rights",
+      "environment",
+      "gram sabha"
+    ]
+  },
+  {
+    "id": "law_021",
+    "name_en": "Constitution of India - Fundamental Rights (Articles 12-35)",
+    "name_hi": "भारत का संविधान - मौलिक अधिकार (अनुच्छेद 12-35)",
+    "category": "constitutional",
+    "summary_en": "Fundamental Rights guaranteed to every citizen — equality, freedom, protection from exploitation, religious freedom, cultural rights, and right to constitutional remedies.",
+    "summary_hi": "हर नागरिक को गारंटीकृत मौलिक अधिकार — समानता, स्वतंत्रता, शोषण से सुरक्षा, धार्मिक स्वतंत्रता, सांस्कृतिक अधिकार, और संवैधानिक उपचार का अधिकार।",
+    "key_sections": [
+      {
+        "section": "Article 14",
+        "title_en": "Right to Equality",
+        "title_hi": "समानता का अधिकार",
+        "explanation_en": "The State shall not deny any person equality before law or equal protection of laws.",
+        "explanation_hi": "राज्य किसी भी व्यक्ति को कानून के समक्ष समानता या कानूनों के समान संरक्षण से वंचित नहीं करेगा।"
+      },
+      {
+        "section": "Article 19",
+        "title_en": "Right to Freedom",
+        "title_hi": "स्वतंत्रता का अधिकार",
+        "explanation_en": "Freedom of speech, assembly, association, movement, residence, and profession. Subject to reasonable restrictions.",
+        "explanation_hi": "भाषण, सभा, संघ, आवागमन, निवास और व्यवसाय की स्वतंत्रता। उचित प्रतिबंधों के अधीन।"
+      },
+      {
+        "section": "Article 21",
+        "title_en": "Right to Life & Personal Liberty",
+        "title_hi": "जीवन और व्यक्तिगत स्वतंत्रता का अधिकार",
+        "explanation_en": "No person shall be deprived of life or personal liberty except according to procedure established by law.",
+        "explanation_hi": "किसी भी व्यक्ति को कानून द्वारा स्थापित प्रक्रिया के अनुसार ही जीवन या स्वतंत्रता से वंचित किया जा सकता है।"
+      },
+      {
+        "section": "Article 32",
+        "title_en": "Right to Constitutional Remedies",
+        "title_hi": "संवैधानिक उपचार का अधिकार",
+        "explanation_en": "Right to approach the Supreme Court directly if fundamental rights are violated. Dr. Ambedkar called it the 'heart and soul' of the Constitution.",
+        "explanation_hi": "मौलिक अधिकारों के उल्लंघन पर सीधे सुप्रीम कोर्ट जाने का अधिकार। डॉ. अम्बेडकर ने इसे संविधान की 'आत्मा' कहा।"
+      }
+    ],
+    "practical_tip_en": "If any fundamental right is violated, you can file a writ petition directly in the High Court (Article 226) or Supreme Court (Article 32).",
+    "practical_tip_hi": "किसी भी मौलिक अधिकार के उल्लंघन पर आप सीधे उच्च न्यायालय (अनुच्छेद 226) या सुप्रीम कोर्ट (अनुच्छेद 32) में रिट याचिका दायर कर सकते हैं।",
+    "tags": [
+      "constitution",
+      "fundamental rights",
+      "equality",
+      "freedom",
+      "liberty",
+      "writ"
+    ]
+  },
+  {
+    "id": "law_022",
+    "name_en": "Domestic Violence Act 2005",
+    "name_hi": "घरेलू हिंसा से महिला संरक्षण अधिनियम 2005",
+    "category": "family_marriage",
+    "summary_en": "Protects women from domestic violence — physical, emotional, sexual, verbal, and economic abuse by husband or relatives.",
+    "summary_hi": "महिलाओं को घरेलू हिंसा से सुरक्षा — पति या रिश्तेदारों द्वारा शारीरिक, भावनात्मक, यौन, मौखिक और आर्थिक दुर्व्यवहार।",
+    "key_sections": [
+      {
+        "section": "Section 3",
+        "title_en": "Definition of Domestic Violence",
+        "title_hi": "घरेलू हिंसा की परिभाषा",
+        "explanation_en": "Includes physical, sexual, verbal, emotional, and economic abuse. Threats, harassment, and dowry demands are also covered.",
+        "explanation_hi": "शारीरिक, यौन, मौखिक, भावनात्मक और आर्थिक दुर्व्यवहार शामिल। धमकी, उत्पीड़न और दहेज की मांग भी शामिल।"
+      },
+      {
+        "section": "Section 12",
+        "title_en": "Right to Reside in Shared Household",
+        "title_hi": "साझा घर में रहने का अधिकार",
+        "explanation_en": "A woman has the right to live in the shared household. She cannot be evicted.",
+        "explanation_hi": "महिला को साझा घर में रहने का अधिकार है। उसे बेदखल नहीं किया जा सकता।"
+      }
+    ],
+    "practical_tip_en": "Call Women Helpline 181 or police 100 for immediate help. You can also approach a Protection Officer or NGO.",
+    "practical_tip_hi": "तुरंत सहायता के लिए महिला हेल्पलाइन 181 या पुलिस 100 पर कॉल करें। संरक्षण अधिकारी या NGO से भी संपर्क कर सकती हैं।",
+    "tags": [
+      "domestic violence",
+      "women",
+      "abuse",
+      "protection",
+      "family"
+    ]
+  },
+  {
+    "id": "law_023",
+    "name_en": "Motor Vehicles Act 1988 (Amendment 2019)",
+    "name_hi": "मोटर वाहन अधिनियम 1988 (2019 संशोधन)",
+    "category": "criminal",
+    "summary_en": "Regulates traffic rules, vehicle registration, insurance, and penalties for traffic violations.",
+    "summary_hi": "यातायात नियमों, वाहन पंजीकरण, बीमा और यातायात नियमों के उल्लंघन पर दंड को नियंत्रित करता है।",
+    "key_sections": [
+      {
+        "section": "Section 129",
+        "title_en": "Wearing of Protective Headgear",
+        "title_hi": "हेलमेट पहनना",
+        "explanation_en": "Mandatory to wear a helmet while riding a two-wheeler. Non-compliance results in fine.",
+        "explanation_hi": "दुपहिया वाहन चलाते समय हेलमेट पहनना अनिवार्य है। ऐसा न करने पर जुर्माना लगेगा।"
+      },
+      {
+        "section": "Section 185",
+        "title_en": "Drunk Driving",
+        "title_hi": "शराब पीकर गाड़ी चलाना",
+        "explanation_en": "Driving under influence is punishable with up to 6 months imprisonment and/or ₹10,000 fine for first offence.",
+        "explanation_hi": "नशे में गाड़ी चलाने पर पहले अपराध के लिए 6 महीने तक की जेल और/या ₹10,000 जुर्माना हो सकता है।"
+      }
+    ],
+    "practical_tip_en": "Keep your driving license, RC, insurance, and PUC certificate handy. You can store them digitally in DigiLocker or mParivahan.",
+    "practical_tip_hi": "अपना ड्राइविंग लाइसेंस, RC, बीमा और PUC प्रमाणपत्र साथ रखें। आप इन्हें DigiLocker या mParivahan में डिजिटल रूप से सुरक्षित कर सकते हैं।",
+    "tags": [
+      "traffic",
+      "driving",
+      "vehicle",
+      "challan",
+      "helmet",
+      "accident"
+    ]
+  },
+  {
+    "id": "law_024",
+    "name_en": "Maternity Benefit Act 1961",
+    "name_hi": "मातृत्व लाभ अधिनियम 1961",
+    "category": "labour_employment",
+    "summary_en": "Protects the employment of women during the time of her maternity and entitles her of a full paid absence from work.",
+    "summary_hi": "मातृत्व के समय महिलाओं के रोजगार की रक्षा करता है और उन्हें काम से पूर्ण वेतन के साथ अनुपस्थिति का अधिकार देता है।",
+    "key_sections": [
+      {
+        "section": "Section 5",
+        "title_en": "Right to Maternity Benefit",
+        "title_hi": "मातृत्व लाभ का अधिकार",
+        "explanation_en": "Every woman shall be entitled to maternity benefits of 26 weeks of paid leave.",
+        "explanation_hi": "हर महिला 26 सप्ताह के सवैतनिक मातृत्व अवकाश की हकदार होगी।"
+      },
+      {
+        "section": "Section 12",
+        "title_en": "Dismissal during absence",
+        "title_hi": "अनुपस्थिति के दौरान बर्खास्तगी",
+        "explanation_en": "It is unlawful for an employer to discharge or dismiss a woman who is on maternity leave.",
+        "explanation_hi": "मातृत्व अवकाश पर रहने वाली महिला को नौकरी से निकालना गैरकानूनी है।"
+      }
+    ],
+    "practical_tip_en": "You must have worked for at least 80 days in the 12 months immediately preceding the date of expected delivery to claim benefits.",
+    "practical_tip_hi": "लाभ का दावा करने के लिए आपको अनुमानित डिलीवरी की तारीख से ठीक पहले के 12 महीनों में कम से कम 80 दिन काम करना जरूरी है।",
+    "tags": [
+      "maternity",
+      "pregnancy",
+      "women",
+      "employment",
+      "leave"
+    ]
+  },
+  {
+    "id": "law_025",
+    "name_en": "Payment of Gratuity Act 1972",
+    "name_hi": "ग्रेच्युटी भुगतान अधिनियम 1972",
+    "category": "labour_employment",
+    "summary_en": "Provides for a scheme for the payment of gratuity to employees engaged in factories, mines, oilfields, plantations, ports, railway companies, shops or other establishments.",
+    "summary_hi": "कारखानों, खदानों, तेल क्षेत्रों, बागानों, बंदरगाहों, रेलवे कंपनियों, दुकानों और अन्य प्रतिष्ठानों में लगे कर्मचारियों को ग्रेच्युटी के भुगतान की योजना प्रदान करता है।",
+    "key_sections": [
+      {
+        "section": "Section 4",
+        "title_en": "Payment of Gratuity",
+        "title_hi": "ग्रेच्युटी का भुगतान",
+        "explanation_en": "Gratuity shall be payable to an employee on the termination of his employment after he has rendered continuous service for not less than five years.",
+        "explanation_hi": "अपनी रोजगार की समाप्ति पर, कम से कम पांच साल की निरंतर सेवा पूरी होने पर एक कर्मचारी को ग्रेच्युटी मिलेगी।"
+      }
+    ],
+    "practical_tip_en": "If you have worked for more than 4 years and 240 days with the same employer, you are legally entitled to receive Gratuity when leaving the job.",
+    "practical_tip_hi": "यदि आपने एक ही कंपनी में 4 साल और 240 दिनों से ज्यादा काम किया है, तो नौकरी छोड़ते समय आपको ग्रेच्युटी पाने का कानूनी हक है।",
+    "tags": [
+      "gratuity",
+      "employment",
+      "resignation",
+      "retirement",
+      "bonus"
+    ]
+  },
+  {
+    "id": "law_026",
+    "name_en": "Negotiable Instruments Act 1881",
+    "name_hi": "परक्राम्य लिखत अधिनियम 1881",
+    "category": "criminal",
+    "summary_en": "Deals with bounced cheques and other financial promissory notes.",
+    "summary_hi": "बाउंस हुए चेक और अन्य वित्तीय वादों से संबंधित मामलों से निपटता है।",
+    "key_sections": [
+      {
+        "section": "Section 138",
+        "title_en": "Dishonour of Cheque",
+        "title_hi": "चेक बाउंस होना",
+        "explanation_en": "If a cheque is dishonoured due to insufficient funds, the drawer may be punished with up to 2 years imprisonment or fine up to twice the cheque amount or both.",
+        "explanation_hi": "पर्याप्त धनराशि न होने से चेक बाउंस होने पर 2 साल तक की सज़ा या चेक की रकम का दोगुना जुर्माना या दोनों हो सकते हैं।"
+      }
+    ],
+    "practical_tip_en": "If a cheque bounces, you must send a legal notice to the person within 30 days of receiving the cheque bounce memo from the bank.",
+    "practical_tip_hi": "यदि चेक बाउंस होता है, तो बैंक से मेमो मिलने के 30 दिनों के भीतर आपको उस व्यक्ति को लीगल नोटिस भेजना होगा।",
+    "tags": [
+      "cheque",
+      "bounce",
+      "finance",
+      "fraud",
+      "money"
+    ]
+  },
+  {
+    "id": "law_027",
+    "name_en": "Maintenance & Welfare of Parents & Senior Citizens Act 2007",
+    "name_hi": "माता-पिता और वरिष्ठ नागरिकों का भरण-पोषण और कल्याण अधिनियम 2007",
+    "category": "family_marriage",
+    "summary_en": "Ensures the maintenance and welfare of parents and senior citizens by their children or relatives.",
+    "summary_hi": "बच्चों या रिश्तेदारों द्वारा माता-पिता और वरिष्ठ नागरिकों का भरण-पोषण और कल्याण सुनिश्चित करता है।",
+    "key_sections": [
+      {
+        "section": "Section 4",
+        "title_en": "Maintenance of Parents",
+        "title_hi": "माता-पिता का भरण-पोषण",
+        "explanation_en": "A senior citizen implies parents/grandparents who are unable to maintain themselves, are entitled to make an application for maintenance against adult children.",
+        "explanation_hi": "ऐसे माता-पिता जो खुद की देखभाल नहीं कर सकते, वे अपने वयस्क बच्चों से भरण-पोषण के लिए आवेदन कर सकते हैं।"
+      },
+      {
+        "section": "Section 24",
+        "title_en": "Exposure and abandonment",
+        "title_hi": "असुरक्षित छोड़ना",
+        "explanation_en": "Abandoning a senior citizen is a criminal offence punishable with up to 3 months imprisonment or a ₹5,000 fine or both.",
+        "explanation_hi": "वरिष्ठ नागरिक को छोड़ देना अपराध है, जिसके लिए 3 महीने की सज़ा या ₹5,000 जुर्माना या दोनों हो सकते हैं।"
+      }
+    ],
+    "practical_tip_en": "Senior citizens can approach the Maintenance Tribunal in their district for fast and free legal remedy without the need for lawyers.",
+    "practical_tip_hi": "वरिष्ठ नागरिक वकीलों की आवश्यकता के बिना त्वरित और मुफ्त कानूनी उपाय के लिए अपने जिले के भरण-पोषण न्यायाधिकरण से संपर्क कर सकते हैं।",
+    "tags": [
+      "parents",
+      "senior citizens",
+      "maintenance",
+      "family",
+      "old age"
+    ]
+  },
+  {
+    "id": "law_028",
+    "name_en": "Street Vendors Act 2014",
+    "name_hi": "पथ विक्रेता (रेहड़ी-पटरी वाले) अधिनियम 2014",
+    "category": "labour_employment",
+    "summary_en": "Protects the rights of urban street vendors to ply their trade and regulates street vending activities.",
+    "summary_hi": "शहरी रेहड़ी-पटरी वालों के अपने व्यापार करने के अधिकारों की रक्षा करता है और पथ विक्रेताओं की गतिविधियों को नियंत्रित करता है।",
+    "key_sections": [
+      {
+        "section": "Section 3",
+        "title_en": "Protection of vendors",
+        "title_hi": "विक्रेताओं की सुरक्षा",
+        "explanation_en": "No street vendor shall be evicted or relocated till a survey is completed and certificate of vending is issued.",
+        "explanation_hi": "जब तक सर्वेक्षण पूरा नहीं होता और वेंडिंग प्रमाणपत्र जारी नहीं होता, तब तक किसी भी विक्रेता को बेदखल नहीं किया जाएगा।"
+      }
+    ],
+    "practical_tip_en": "Under this Act, police or municipal authorities cannot illegally harass or evict a registered street vendor without following due process.",
+    "practical_tip_hi": "इस अधिनियम के तहत, पुलिस या नगर निगम अधिकारी उचित प्रक्रिया का पालन किए बिना किसी पंजीकृत पथ विक्रेता को प्रताड़ित या बेदखल नहीं कर सकते हैं।",
+    "tags": [
+      "vendor",
+      "street",
+      "employment",
+      "municipality",
+      "rights"
+    ]
+  },
+  {
+    "id": "law_029",
+    "name_en": "Right to Public Services Legislation",
+    "name_hi": "लोक सेवा गारंटी अधिनियम",
+    "category": "consumer_rights",
+    "summary_en": "Ensures delivery of public services (like issuing certificates, ration card, passport) to citizens within a stipulated time limit.",
+    "summary_hi": "नागरिकों को एक निर्धारित समय सीमा के भीतर सार्वजनिक सेवाओं (जैसे प्रमाण पत्र, राशन कार्ड, पासपोर्ट आदि) की डिलीवरी सुनिश्चित करता है।",
+    "key_sections": [
+      {
+        "section": "General Rule",
+        "title_en": "Time Bound Delivery",
+        "title_hi": "समयबद्ध सेवा",
+        "explanation_en": "Government officials are bound to provide services within fixed time limits. Failure results in a fine heavily deducted from the officer’s salary.",
+        "explanation_hi": "सरकारी अधिकारी निर्धारित समय में सेवा देने के लिए बाध्य हैं, ऐसा नहीं होने पर अधिकारी के वेतन से जुर्माना काटा जाता है।"
+      }
+    ],
+    "practical_tip_en": "If your Govt work (Income Cert, Caste Cert, Driving License) is delayed, you can file an appeal under your State’s Right to Services Act and get the errant officer fined.",
+    "practical_tip_hi": "यदि आपका सरकारी काम (जैसे आय प्रमाणपत्र, ड्राइविंग लाइसेंस) தாமद से हो रहा है, तो आप अपने राज्य के सेवा के अधिकार के तहत अपील कर सकते हैं और लापरवाह अधिकारी पर जुर्माना लगवा सकते हैं।",
+    "tags": [
+      "public service",
+      "government",
+      "certificates",
+      "bribe",
+      "time"
+    ]
+  },
+  {
+    "id": "law_030",
+    "name_en": "Indian Contract Act 1872",
+    "name_hi": "भारतीय अनुबंध अधिनियम 1872",
+    "category": "property_land",
+    "summary_en": "Deals with the formulation, execution, and breach of contracts and agreements.",
+    "summary_hi": "अनुबंधों और समझौतों के निर्माण, निष्पादन और उल्लंघन से निपटता है।",
+    "key_sections": [
+      {
+        "section": "Section 10",
+        "title_en": "What agreements are contracts",
+        "title_hi": "कौन से समझौते अनुबंध हैं",
+        "explanation_en": "Agreements made by free consent, by competent parties, for lawful consideration are valid contracts.",
+        "explanation_hi": "स्वतंत्र सहमति से, सक्षम पक्षों द्वारा, वैध विचार के लिए किए गए समझौते वैध अनुबंध माने जाते हैं।"
+      }
+    ],
+    "practical_tip_en": "A verbal agreement is legally binding in India, but it is extremely difficult to prove in court. Always execute written agreements for major transactions.",
+    "practical_tip_hi": "मौखिक समझौता भारत में कानूनी रूप से बाध्यकारी है, लेकिन अदालत में साबित करना बहुत मुश्किल है। बड़े लेनदेन के लिए हमेशा लिखित समझौता करें।",
+    "tags": [
+      "contract",
+      "agreement",
+      "business",
+      "lawsuit",
+      "breach"
+    ]
+  },
+  {
+    "id": "law_031",
+    "name_en": "Registration Act 1908",
+    "name_hi": "पंजीकरण अधिनियम 1908",
+    "category": "property_land",
+    "summary_en": "Provides mandatory registration framework for key property documents to ensure legal validity and public notice.",
+    "summary_hi": "महत्वपूर्ण संपत्ति दस्तावेज़ों के अनिवार्य पंजीकरण की व्यवस्था प्रदान करता है ताकि कानूनी वैधता और सार्वजनिक सूचना सुनिश्चित हो।",
+    "key_sections": [
+      {
+        "section": "Section 17",
+        "title_en": "Compulsory Registration",
+        "title_hi": "अनिवार्य पंजीकरण",
+        "explanation_en": "Documents affecting immovable property (like sale deeds and gift deeds) must be registered.",
+        "explanation_hi": "अचल संपत्ति से संबंधित दस्तावेज़ (जैसे बिक्री विलेख, उपहार विलेख) का पंजीकरण अनिवार्य है।"
+      }
+    ],
+    "practical_tip_en": "Before buying land, verify that the sale deed is properly registered and stamped.",
+    "practical_tip_hi": "भूमि खरीदने से पहले सुनिश्चित करें कि बिक्री विलेख सही तरीके से पंजीकृत और स्टाम्पित है।",
+    "tags": [
+      "registration",
+      "property",
+      "sale deed",
+      "land",
+      "documents"
+    ]
+  },
+  {
+    "id": "law_032",
+    "name_en": "Hindu Succession Act 1956",
+    "name_hi": "हिंदू उत्तराधिकार अधिनियम 1956",
+    "category": "family_marriage",
+    "summary_en": "Governs inheritance and succession for Hindus, including equal coparcenary rights for daughters after the 2005 amendment.",
+    "summary_hi": "हिंदुओं के लिए विरासत और उत्तराधिकार को नियंत्रित करता है, और 2005 संशोधन के बाद बेटियों को समान सहभाजक अधिकार देता है।",
+    "key_sections": [
+      {
+        "section": "Section 6",
+        "title_en": "Coparcenary Rights of Daughters",
+        "title_hi": "बेटियों के सहभाजक अधिकार",
+        "explanation_en": "Daughters have the same rights and liabilities in coparcenary property as sons.",
+        "explanation_hi": "बेटियों को पैतृक सहभाजक संपत्ति में बेटों के समान अधिकार और दायित्व प्राप्त हैं।"
+      }
+    ],
+    "practical_tip_en": "If ancestral property is divided, daughters can claim an equal share with sons.",
+    "practical_tip_hi": "यदि पैतृक संपत्ति का बंटवारा हो, तो बेटियां बेटों के बराबर हिस्सा मांग सकती हैं।",
+    "tags": [
+      "inheritance",
+      "succession",
+      "family",
+      "daughters rights",
+      "property"
+    ]
+  },
+  {
+    "id": "law_033",
+    "name_en": "Employees' Compensation Act 1923",
+    "name_hi": "कर्मचारी क्षतिपूर्ति अधिनियम 1923",
+    "category": "labour_employment",
+    "summary_en": "Provides compensation to employees or their dependents for injury, disability, or death arising out of employment.",
+    "summary_hi": "रोज़गार के दौरान चोट, विकलांगता या मृत्यु होने पर कर्मचारी या उनके आश्रितों को क्षतिपूर्ति प्रदान करता है।",
+    "key_sections": [
+      {
+        "section": "Section 3",
+        "title_en": "Employer's Liability for Compensation",
+        "title_hi": "नियोक्ता की क्षतिपूर्ति देयता",
+        "explanation_en": "Employer is liable to pay compensation when personal injury is caused by accident arising out of and in course of employment.",
+        "explanation_hi": "यदि नौकरी के दौरान दुर्घटना से व्यक्तिगत चोट होती है, तो नियोक्ता क्षतिपूर्ति देने का जिम्मेदार होता है।"
+      }
+    ],
+    "practical_tip_en": "Keep medical records and employment proof ready to claim compensation quickly.",
+    "practical_tip_hi": "क्षतिपूर्ति दावे के लिए चिकित्सा रिकॉर्ड और रोजगार प्रमाण तैयार रखें।",
+    "tags": [
+      "employee",
+      "compensation",
+      "injury",
+      "workplace accident",
+      "labour"
+    ]
+  },
+  {
+    "id": "law_034",
+    "name_en": "Narcotic Drugs and Psychotropic Substances Act 1985 (NDPS)",
+    "name_hi": "नारकोटिक ड्रग्स और साइकोट्रोपिक पदार्थ अधिनियम 1985 (NDPS)",
+    "category": "criminal",
+    "summary_en": "Regulates narcotic drugs and psychotropic substances and prescribes strict punishment for illegal possession, sale, and trafficking.",
+    "summary_hi": "नशीले और मन:प्रभावी पदार्थों को नियंत्रित करता है और अवैध कब्जे, बिक्री और तस्करी के लिए कड़े दंड निर्धारित करता है।",
+    "key_sections": [
+      {
+        "section": "Section 21",
+        "title_en": "Punishment for Contravention (Manufactured Drugs)",
+        "title_hi": "उल्लंघन पर दंड (निर्मित ड्रग्स)",
+        "explanation_en": "Illegal possession or trade of manufactured drugs can lead to severe imprisonment and fine depending on quantity.",
+        "explanation_hi": "निर्मित ड्रग्स का अवैध कब्जा या व्यापार मात्रा के आधार पर कठोर कारावास और जुर्माने का कारण बन सकता है।"
+      }
+    ],
+    "practical_tip_en": "In NDPS cases, legal representation is crucial because bail and procedure rules are stringent.",
+    "practical_tip_hi": "NDPS मामलों में जमानत और प्रक्रिया के नियम कड़े होते हैं, इसलिए कानूनी प्रतिनिधित्व बहुत महत्वपूर्ण है।",
+    "tags": [
+      "NDPS",
+      "criminal",
+      "drugs",
+      "trafficking",
+      "bail"
+    ]
+  },
+  {
+    "id": "law_035",
+    "name_en": "Legal Metrology Act 2009",
+    "name_hi": "कानूनी मेट्रोलॉजी अधिनियम 2009",
+    "category": "consumer_rights",
+    "summary_en": "Protects consumers from unfair trade in weights, measures, and packaged commodities through standardization and labeling norms.",
+    "summary_hi": "मानकीकरण और लेबलिंग नियमों के जरिए वजन, माप और पैकेज्ड वस्तुओं में अनुचित व्यापार से उपभोक्ताओं की रक्षा करता है।",
+    "key_sections": [
+      {
+        "section": "Section 18",
+        "title_en": "Declarations on Pre-packaged Commodities",
+        "title_hi": "पूर्व-पैक वस्तुओं पर अनिवार्य घोषणाएं",
+        "explanation_en": "Packages must carry key details like quantity, MRP, manufacturer details, and date information.",
+        "explanation_hi": "पैकेट पर मात्रा, MRP, निर्माता का विवरण और तिथि जैसी जरूरी जानकारी होना अनिवार्य है।"
+      }
+    ],
+    "practical_tip_en": "Check MRP and net quantity before purchase; misleading package labels can be reported to consumer authorities.",
+    "practical_tip_hi": "खरीदने से पहले MRP और शुद्ध मात्रा जांचें; भ्रामक पैकेज लेबल की शिकायत उपभोक्ता प्राधिकरण में की जा सकती है।",
+    "tags": [
+      "consumer",
+      "weights",
+      "measures",
+      "MRP",
+      "packaging"
+    ]
+  },
+  {
+    "id": "law_036",
+    "name_en": "Indian Evidence Act 1872 / Bharatiya Sakshya Adhiniyam 2023",
+    "name_hi": "भारतीय साक्ष्य अधिनियम 1872 / भारतीय साक्ष्य अधिनियम 2023",
+    "category": "digital_cyber",
+    "summary_en": "Defines rules for admissibility and proof of evidence, including electronic records in criminal and civil proceedings.",
+    "summary_hi": "फौजदारी और दीवानी कार्यवाहियों में इलेक्ट्रॉनिक रिकॉर्ड सहित साक्ष्यों की ग्राह्यता और प्रमाण के नियम निर्धारित करता है।",
+    "key_sections": [
+      {
+        "section": "Section 65B (Evidence Act)",
+        "title_en": "Admissibility of Electronic Records",
+        "title_hi": "इलेक्ट्रॉनिक रिकॉर्ड की ग्राह्यता",
+        "explanation_en": "Electronic records are admissible subject to statutory conditions, often supported by a certificate.",
+        "explanation_hi": "कानूनी शर्तों के अधीन इलेक्ट्रॉनिक रिकॉर्ड ग्राह्य होते हैं, जिनके लिए अक्सर प्रमाणपत्र आवश्यक होता है।"
+      }
+    ],
+    "practical_tip_en": "Preserve metadata, original files, and chain of custody for digital evidence.",
+    "practical_tip_hi": "डिजिटल साक्ष्य के लिए मेटाडेटा, मूल फाइलें और अभिरक्षा श्रृंखला सुरक्षित रखें।",
+    "tags": [
+      "evidence",
+      "electronic records",
+      "digital proof",
+      "cyber",
+      "court"
+    ]
+  },
+  {
+    "id": "law_037",
+    "name_en": "Clinical Establishments Act 2010",
+    "name_hi": "क्लिनिकल एस्टैब्लिशमेंट्स अधिनियम 2010",
+    "category": "health_medical",
+    "summary_en": "Provides for registration and regulation of clinical establishments to ensure minimum standards of healthcare services.",
+    "summary_hi": "स्वास्थ्य सेवाओं के न्यूनतम मानकों को सुनिश्चित करने के लिए क्लिनिकल संस्थानों के पंजीकरण और विनियमन का प्रावधान करता है।",
+    "key_sections": [
+      {
+        "section": "Section 11",
+        "title_en": "Registration of Clinical Establishments",
+        "title_hi": "क्लिनिकल संस्थानों का पंजीकरण",
+        "explanation_en": "Clinical establishments must be registered and comply with prescribed standards.",
+        "explanation_hi": "क्लिनिकल संस्थानों का पंजीकरण और निर्धारित मानकों का पालन अनिवार्य है।"
+      }
+    ],
+    "practical_tip_en": "Ask hospitals for a detailed bill and records; recognized facilities are expected to follow notified standards.",
+    "practical_tip_hi": "अस्पताल से विस्तृत बिल और रिकॉर्ड लें; मान्यता प्राप्त संस्थानों को अधिसूचित मानकों का पालन करना होता है।",
+    "tags": [
+      "healthcare",
+      "hospital",
+      "clinic",
+      "medical standards",
+      "patients rights"
+    ]
+  },
+  {
+    "id": "law_038",
+    "name_en": "National Commission for Minorities Act 1992",
+    "name_hi": "राष्ट्रीय अल्पसंख्यक आयोग अधिनियम 1992",
+    "category": "education",
+    "summary_en": "Constitutes the National Commission for Minorities and supports safeguarding rights, including educational rights of minorities.",
+    "summary_hi": "राष्ट्रीय अल्पसंख्यक आयोग का गठन करता है और अल्पसंख्यकों के अधिकारों, विशेषकर शैक्षिक अधिकारों की सुरक्षा में सहायता करता है।",
+    "key_sections": [
+      {
+        "section": "Section 9",
+        "title_en": "Functions of the Commission",
+        "title_hi": "आयोग के कार्य",
+        "explanation_en": "Commission evaluates safeguards for minorities and addresses deprivation of their rights.",
+        "explanation_hi": "आयोग अल्पसंख्यकों के सुरक्षा उपायों की समीक्षा करता है और अधिकारों से वंचित होने के मामलों को देखता है।"
+      }
+    ],
+    "practical_tip_en": "Minority students facing institutional discrimination can file representations before relevant state or national minority bodies.",
+    "practical_tip_hi": "संस्थागत भेदभाव झेल रहे अल्पसंख्यक छात्र संबंधित राज्य या राष्ट्रीय अल्पसंख्यक निकायों के समक्ष आवेदन दे सकते हैं।",
+    "tags": [
+      "education",
+      "minority",
+      "rights",
+      "commission",
+      "students"
+    ]
+  },
+  {
+    "id": "law_039",
+    "name_en": "Water (Prevention and Control of Pollution) Act 1974",
+    "name_hi": "जल (प्रदूषण निवारण और नियंत्रण) अधिनियम 1974",
+    "category": "environment",
+    "summary_en": "A core anti-pollution law that controls water pollution and empowers pollution control boards.",
+    "summary_hi": "यह प्रमुख प्रदूषण-रोधी कानून जल प्रदूषण को नियंत्रित करता है और प्रदूषण नियंत्रण बोर्डों को शक्तियां देता है।",
+    "key_sections": [
+      {
+        "section": "Section 24",
+        "title_en": "Prohibition on Polluting Streams and Wells",
+        "title_hi": "नालों और कुओं को प्रदूषित करने पर प्रतिबंध",
+        "explanation_en": "No person shall knowingly discharge polluting matter into streams or wells beyond permissible standards.",
+        "explanation_hi": "कोई व्यक्ति अनुमत मानकों से अधिक प्रदूषक पदार्थ नालों या कुओं में नहीं छोड़ सकता।"
+      }
+    ],
+    "practical_tip_en": "Industrial discharge complaints can be made to the State Pollution Control Board with photos and location details.",
+    "practical_tip_hi": "औद्योगिक प्रदूषण की शिकायत फोटो और स्थान विवरण के साथ राज्य प्रदूषण नियंत्रण बोर्ड में करें।",
+    "tags": [
+      "water pollution",
+      "environment",
+      "SPCB",
+      "industry",
+      "compliance"
+    ]
+  },
+  {
+    "id": "law_040",
+    "name_en": "Protection of Human Rights Act 1993",
+    "name_hi": "मानवाधिकार संरक्षण अधिनियम 1993",
+    "category": "constitutional",
+    "summary_en": "Establishes national and state human rights commissions to protect rights related to life, liberty, equality, and dignity.",
+    "summary_hi": "जीवन, स्वतंत्रता, समानता और गरिमा से जुड़े अधिकारों की रक्षा के लिए राष्ट्रीय और राज्य मानवाधिकार आयोगों की स्थापना करता है।",
+    "key_sections": [
+      {
+        "section": "Section 12",
+        "title_en": "Functions of Human Rights Commission",
+        "title_hi": "मानवाधिकार आयोग के कार्य",
+        "explanation_en": "Commission inquires into human rights violations and recommends remedial measures.",
+        "explanation_hi": "आयोग मानवाधिकार उल्लंघन की जांच करता है और उपचारात्मक उपायों की सिफारिश करता है।"
+      }
+    ],
+    "practical_tip_en": "For custodial violence or serious rights violations, complaints can be filed before the NHRC or SHRC with supporting documents.",
+    "practical_tip_hi": "हिरासत हिंसा या गंभीर अधिकार उल्लंघन पर सहायक दस्तावेजों के साथ NHRC या SHRC में शिकायत दर्ज की जा सकती है।",
+    "tags": [
+      "human rights",
+      "constitutional",
+      "NHRC",
+      "liberty",
+      "dignity"
+    ]
+  }
+]
