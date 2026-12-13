@@ -7,8 +7,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
 import { useLanguage } from '../context/LanguageContext';
 import { G, gradientStart, gradientEnd } from '../theme/gradients';
-
-const SYSTEM_PROMPT = `You are Kanoon Saathi, a friendly Indian legal guide for common citizens. Answer only questions related to Indian laws. Use simple, easy-to-understand language. Always add a disclaimer: 'This is general legal information, not legal advice. Consult a lawyer for your specific case.' Never give advice on pending court cases. Cite the relevant Act and Section number when possible. If the user asks in Hindi, respond in Hindi. If the user asks in English, respond in English.`;
+import { API_BASE_URL } from '../config';
 
 const SUGGESTED_QUESTIONS = [
   { en: "What are my rights if police arrest me?", hi: "अगर पुलिस मुझे गिरफ्तार करे तो मेरे क्या अधिकार हैं?" },
@@ -36,42 +35,38 @@ export default function AskAIScreen() {
     setIsLoading(true);
 
     try {
-      const apiMessages = [
-        { role: 'user', content: SYSTEM_PROMPT },
-        { role: 'assistant', content: 'Understood. I am Kanoon Saathi, ready to help with Indian legal questions in simple language.' },
-        ...newMessages.map(m => ({ role: m.role, content: m.content })),
-      ];
-
-      const response = await fetch('https://api.anthropic.com/v1/messages', {
+      const response = await fetch(`${API_BASE_URL}/api/ai/chat`, {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'x-api-key': 'YOUR_ANTHROPIC_API_KEY',
-          'anthropic-version': '2023-06-01',
-        },
+        headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          model: 'claude-sonnet-4-20250514',
-          max_tokens: 1024,
-          messages: apiMessages,
+          messages: newMessages.slice(-20).map(({ role, content }) => ({ role, content })),
         }),
       });
 
       const data = await response.json();
-      const aiReply = data.content?.[0]?.text || t(
-        'Sorry, I could not process your question. Please try again.',
-        'क्षमा करें, मैं आपके प्रश्न को संसाधित नहीं कर सका। कृपया पुनः प्रयास करें।'
-      );
+      if (!response.ok) throw new Error(data.error || 'The AI service could not process your question.');
+      if (typeof data.reply !== 'string' || !data.reply.trim()) {
+        throw new Error('The AI service returned an empty response. Please try again.');
+      }
 
-      setMessages([...newMessages, { role: 'assistant', content: aiReply }]);
+      setMessages([...newMessages, { role: 'assistant', content: data.reply }]);
     } catch (error) {
+      const errorMessage =
+        error instanceof TypeError
+          ? t(
+              'Unable to reach Kanoon Saathi. Check that the API server is running, then try again.',
+              'कानून साथी से संपर्क नहीं हो पाया। कृपया API सर्वर चालू है या नहीं जांचें और फिर प्रयास करें।'
+            )
+          : error.message ||
+            t(
+              'Sorry, I could not process your question. Please try again.',
+              'क्षमा करें, मैं आपके प्रश्न को संसाधित नहीं कर सका। कृपया पुनः प्रयास करें।'
+            );
       setMessages([
         ...newMessages,
         {
           role: 'assistant',
-          content: t(
-            '⚠️ Unable to connect to AI service. Please check your internet connection and API key configuration, then try again.',
-            '⚠️ AI सेवा से कनेक्ट नहीं हो पा रहा। कृपया अपना इंटरनेट कनेक्शन और API कुंजी कॉन्फ़िगरेशन जांचें, फिर पुनः प्रयास करें।'
-          ),
+          content: `⚠️ ${errorMessage}`,
         },
       ]);
     } finally {
